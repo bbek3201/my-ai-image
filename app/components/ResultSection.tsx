@@ -1,5 +1,6 @@
 import { FileText } from "lucide-react";
 
+// ResultSection.tsx
 export function ResultSection({
   title,
   body,
@@ -8,14 +9,13 @@ export function ResultSection({
   body: string;
 }) {
   return (
-    <div className="mt-6">
-      <h3 className="flex items-center gap-2 text-base font-semibold mb-1">
-        <FileText size={16} />
+    <div className="bg-zinc-50 border border-zinc-200 rounded-xl p-6 transition-all hover:border-zinc-300">
+      <h3 className="text-sm font-semibold text-zinc-500 uppercase tracking-wider mb-3">
         {title}
       </h3>
-      <p className="text-sm text-muted-foreground whitespace-pre-wrap leading-relaxed">
+      <div className="text-zinc-800 leading-relaxed whitespace-pre-wrap">
         {body}
-      </p>
+      </div>
     </div>
   );
 }
